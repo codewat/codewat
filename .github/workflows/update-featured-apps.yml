@@ -1,0 +1,70 @@
+# .github/workflows/update-featured-apps.yml
+name: Update Featured Live Apps
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # Runs every 6 hours
+  workflow_dispatch:
+    inputs:
+      refresh_screenshots:
+        description: "Re-capture all auto-generated app preview screenshots"
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches:
+      - main
+    paths:
+      - "featured-apps.json"
+      - "scripts/update-featured-apps.mjs"
+      - ".github/workflows/update-featured-apps.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-featured-apps
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Playwright Chromium
+        run: |
+          mkdir -p /tmp/pw
+          npm --prefix /tmp/pw install playwright
+          /tmp/pw/node_modules/.bin/playwright install --with-deps chromium
+
+      - name: Update Featured Live Apps in README
+        env:
+          PLAYWRIGHT_PATH: /tmp/pw/node_modules/playwright
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REFRESH_SCREENSHOTS: ${{ inputs.refresh_screenshots || 'false' }}
+        run: node scripts/update-featured-apps.mjs
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if [ -d previews ]; then
+            git add -A previews/
+          fi
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update featured live apps [skip ci]"
+          git push

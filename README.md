@@ -28,6 +28,7 @@
 
 ## 🚀 Featured Live Apps
 
+<!-- FEATURED_APPS:START -->
 | Preview | Application | What It Does | Links |
 | :---: | :--- | :--- | :--- |
 | <img src="https://mysite-ochre-gamma.vercel.app/previews/worshipdeck-songbook.png" width="160" alt="WorshipDeck" /> | **WorshipDeck — Church Songbook** | Offline-first PWA with IndexedDB, PDF.js stage viewer & Firestore realtime sync | [Live App](https://songbook-70d57.web.app) · [Code](https://github.com/codewat/songbook) |
@@ -37,6 +38,7 @@
 | <img src="https://mysite-ochre-gamma.vercel.app/previews/mangaverse-reader.png" width="160" alt="MangaVerse" /> | **MangaVerse Reader** | Manga, Manhwa & Manhua reader with bookmarks & chapter history sync | [Live App](https://mangaapp-eta.vercel.app) · [Code](https://github.com/codewat/manga_app) |
 | <img src="https://mysite-ochre-gamma.vercel.app/previews/workoutwork-timer.png" width="160" alt="Workoutwork" /> | **Workoutwork Timer** | Gym routine builder & interval rest timer for focused workouts | [Live App](https://workout-mocha-zeta.vercel.app) · [Code](https://github.com/codewat/workout) |
 | <img src="https://mysite-ochre-gamma.vercel.app/previews/baby-shower-celebration.png" width="160" alt="Baby Shower" /> | **Baby Shower Celebration** | Interactive event invitation, countdown, RSVP, polls & gift registry | [Live App](https://babyshower-iota-lime.vercel.app) · [Code](https://github.com/codewat/babyshower) |
+<!-- FEATURED_APPS:END -->
 
 > 🌐 Browse all live previews & details on my portfolio: **[mysite-ochre-gamma.vercel.app](https://mysite-ochre-gamma.vercel.app)** ([Repo](https://github.com/codewat/mysite))
 

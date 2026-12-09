@@ -1,0 +1,69 @@
+{
+  "topic": "featured",
+  "excludeRepos": ["codewat", "mysite"],
+  "apps": [
+    {
+      "repo": "guitarchord",
+      "title": "FretCraft — Guitar Chord Shapes & Song Board",
+      "description": "Interactive guitar chord voicing explorer, fretboard shape inspector & song progression board",
+      "liveUrl": "https://guitarchord-eta.vercel.app",
+      "pinned": true
+    },
+    {
+      "repo": "songbook",
+      "title": "WorshipDeck — Church Songbook",
+      "description": "Offline-first PWA with IndexedDB, PDF.js stage viewer & Firestore realtime sync",
+      "liveUrl": "https://songbook-70d57.web.app",
+      "preview": "https://mysite-ochre-gamma.vercel.app/previews/worshipdeck-songbook.png",
+      "pinned": true
+    },
+    {
+      "repo": "bible-app",
+      "title": "Catholic Holy Bible",
+      "description": "All 73 books (DRV), Rosary, Divine Mercy, mood scripture guide & Audio Bible",
+      "liveUrl": "https://bible-app-five-umber.vercel.app",
+      "preview": "https://mysite-ochre-gamma.vercel.app/previews/catholic-holy-bible.png",
+      "pinned": true
+    },
+    {
+      "repo": "massage_clinic",
+      "title": "Charlene Agdan RMT Clinic",
+      "description": "Therapeutic clinic website & online appointment booking portal",
+      "liveUrl": "https://massage-clinic.vercel.app",
+      "preview": "https://mysite-ochre-gamma.vercel.app/previews/charlene-massage-clinic.png",
+      "pinned": true
+    },
+    {
+      "repo": "karaoke2",
+      "title": "Kara-OK (Party Karaoke)",
+      "description": "Dual-phone screen & remote queue karaoke web app hosted on Render",
+      "liveUrl": "https://kara-ok.onrender.com",
+      "preview": "https://mysite-ochre-gamma.vercel.app/previews/kara-ok.png",
+      "pinned": true
+    },
+    {
+      "repo": "manga_app",
+      "title": "MangaVerse Reader",
+      "description": "Manga, Manhwa & Manhua reader with bookmarks & chapter history sync",
+      "liveUrl": "https://mangaapp-eta.vercel.app",
+      "preview": "https://mysite-ochre-gamma.vercel.app/previews/mangaverse-reader.png",
+      "pinned": true
+    },
+    {
+      "repo": "workout",
+      "title": "Workoutwork Timer",
+      "description": "Gym routine builder & interval rest timer for focused workouts",
+      "liveUrl": "https://workout-mocha-zeta.vercel.app",
+      "preview": "https://mysite-ochre-gamma.vercel.app/previews/workoutwork-timer.png",
+      "pinned": true
+    },
+    {
+      "repo": "babyshower",
+      "title": "Baby Shower Celebration",
+      "description": "Interactive event invitation, countdown, RSVP, polls & gift registry",
+      "liveUrl": "https://babyshower-iota-lime.vercel.app",
+      "preview": "https://mysite-ochre-gamma.vercel.app/previews/baby-shower-celebration.png",
+      "pinned": true
+    }
+  ]
+}
